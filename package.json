@@ -1,0 +1,14 @@
+{
+  "name": "crunchy-kettle-corn",
+  "version": "1.0.0",
+  "description": "Crunchy Kettle Corn website with Tailwind CSS and Daisy UI",
+  "main": "index.html",
+  "scripts": {
+    "build-css": "tailwindcss -i ./src/input.css -o ./src/output.css --watch",
+    "dev": "tailwindcss -i ./src/input.css -o ./src/output.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0",
+    "daisyui": "^4.5.0"
+  }
+}
